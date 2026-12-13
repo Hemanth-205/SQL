@@ -46,3 +46,5 @@ SELECT student_id,stipend from learners;
 SELECT*FROM learners WHERE stipend >5000; 
 
 SELECT*FROM learners WHERE stipend = 5000; 
+
+***** 
