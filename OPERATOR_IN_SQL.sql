@@ -42,3 +42,5 @@ SELECT name FROM operator WHERE name is not null;
 SELECT name FROM operator WHERE name is null;
 
 SELECT name,salary*12 as anual_income from operator;
+
+SELECT DISTINCT Department FROM operator;
